@@ -1,0 +1,77 @@
+{{! HERO }}
+<section class="add-project">
+  <h1>ADD MY PROJECT</h1>
+
+  <div class="form-box">
+    <form class="form-flex" onsubmit="addProject(event)">
+      <label>Project Name</label>
+      <input type="text" id="projectName" required />
+
+      <div class="row">
+        <div class="col">
+          <label>Start Date</label>
+          <input type="date" id="startDate" required />
+        </div>
+        <div class="col">
+          <label>End Date</label>
+          <input type="date" id="endDate" required />
+        </div>
+      </div>
+
+      <label>Description</label>
+      <textarea id="description" required></textarea>
+
+      <label>Technologies</label>
+      <div class="row checkbox-row">
+        <label><input type="checkbox" id="node" /> Node Js</label>
+        <label><input type="checkbox" id="next" /> Next Js</label>
+        <label><input type="checkbox" id="react" /> React Js</label>
+        <label><input type="checkbox" id="ts" /> TypeScript</label>
+      </div>
+
+      <label>Upload Image</label>
+      <input type="file" id="image" />
+
+      <button type="submit" id="submit-btn" class="btn-submit">
+        submit
+      </button>
+    </form>
+  </div>
+</section>
+
+<section id="contents">
+  <h2 class="project-title">MY PROJECT</h2>
+
+  <div
+    class="filter-container"
+    style="
+          display: flex;
+          justify-content: center;
+          margin-bottom: 30px;
+          padding: 0 20px;
+        "
+  >
+    <input
+      type="text"
+      id="filterInput"
+      placeholder="Search projects..."
+      onkeyup="handleFilter(event)"
+      style="
+            width: 100%;
+            max-width: 500px;
+            padding: 12px 20px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-family: &quot;Poppins&quot;, sans-serif;
+          "
+    />
+  </div>
+
+  <div id="project-list" class="project-grid"></div>
+</section>
+
+<footer class="footer">
+  <p>© 2026 Sukma Arya • Manado</p>
+</footer>
+
+<script src="assets/scripts/project.js"></script>
